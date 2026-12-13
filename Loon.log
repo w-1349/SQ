@@ -1,7 +1,7 @@
-# 规则合并审计日志 - 2026-12-13 05:04:53
+# 规则合并审计日志 - 2026-12-14 04:24:38
 # ----------------------------------------------------------
-# 最终规则总数: 237111
-# 逻辑精简总数: 3065
+# 最终规则总数: 237393
+# 逻辑精简总数: 3066
 # ----------------------------------------------------------
 
 [包含去重] DOMAIN-SUFFIX,s.axon.ai                            # 溯源: DOMAIN-SUFFIX,axon.ai
@@ -2162,6 +2162,7 @@
 [包含去重] DOMAIN-SUFFIX,container.pepperjam.com              # 溯源: DOMAIN-SUFFIX,pepperjam.com
 [包含去重] DOMAIN-SUFFIX,scout.us2.salesloft.com              # 溯源: DOMAIN-SUFFIX,salesloft.com
 [包含去重] DOMAIN-SUFFIX,solar.sharpmarketing.eu              # 溯源: DOMAIN-SUFFIX,sharpmarketing.eu
+[包含去重] DOMAIN-SUFFIX,stats.traffective.cloud              # 溯源: DOMAIN-SUFFIX,traffective.cloud
 [包含去重] DOMAIN-SUFFIX,fastimage.uve.weibo.com              # 溯源: DOMAIN-SUFFIX,uve.weibo.com
 [包含去重] DOMAIN-SUFFIX,smetrics.williamhill.es              # 溯源: DOMAIN-SUFFIX,williamhill.es
 [包含去重] DOMAIN-SUFFIX,adpia130611.adpinfo.com              # 溯源: DOMAIN-SUFFIX,adpinfo.com
