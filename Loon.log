@@ -1,6 +1,6 @@
-# 规则合并审计日志 - 2026-12-14 04:24:38
+# 规则合并审计日志 - 2026-12-15 07:31:39
 # ----------------------------------------------------------
-# 最终规则总数: 237393
+# 最终规则总数: 238951
 # 逻辑精简总数: 3066
 # ----------------------------------------------------------
 
@@ -27,7 +27,6 @@
 [包含去重] DOMAIN-SUFFIX,stat.4u.pl                           # 溯源: DOMAIN-SUFFIX,4u.pl
 [包含去重] DOMAIN-SUFFIX,t1.612.com                           # 溯源: DOMAIN-SUFFIX,612.com
 [包含去重] DOMAIN-SUFFIX,www.np6.eu                           # 溯源: DOMAIN-SUFFIX,np6.eu
-[包含去重] DOMAIN-SUFFIX,www.xz8.ru                           # 溯源: DOMAIN-SUFFIX,xz8.ru
 [包含去重] DOMAIN-SUFFIX,e.tf.360.cn                          # 溯源: DOMAIN-SUFFIX,tf.360.cn
 [包含去重] DOMAIN-SUFFIX,v.tf.360.cn                          # 溯源: DOMAIN-SUFFIX,tf.360.cn
 [包含去重] DOMAIN-SUFFIX,c.albss.com                          # 溯源: DOMAIN-SUFFIX,albss.com
@@ -331,6 +330,7 @@
 [包含去重] DOMAIN-SUFFIX,p.cquotient.com                      # 溯源: DOMAIN-SUFFIX,cquotient.com
 [包含去重] DOMAIN-SUFFIX,t.douyaobuy.com                      # 溯源: DOMAIN-SUFFIX,douyaobuy.com
 [包含去重] DOMAIN-SUFFIX,yoke.jyhlo0.com                      # 溯源: DOMAIN-SUFFIX,jyhlo0.com
+[包含去重] DOMAIN-SUFFIX,inini.kesug.com                      # 溯源: DOMAIN-SUFFIX,kesug.com
 [包含去重] DOMAIN-SUFFIX,tracking.lqm.io                      # 溯源: DOMAIN-SUFFIX,lqm.io
 [包含去重] DOMAIN-SUFFIX,ott.da.mgtv.com                      # 溯源: DOMAIN-SUFFIX,da.mgtv.com
 [包含去重] DOMAIN-SUFFIX,pc1.da.mgtv.com                      # 溯源: DOMAIN-SUFFIX,da.mgtv.com
@@ -1143,6 +1143,7 @@
 [包含去重] DOMAIN-SUFFIX,push.getbeamer.com                   # 溯源: DOMAIN-SUFFIX,getbeamer.com
 [包含去重] DOMAIN-SUFFIX,radar.snitcher.com                   # 溯源: DOMAIN-SUFFIX,snitcher.com
 [包含去重] DOMAIN-SUFFIX,radioat.oewabox.at                   # 溯源: DOMAIN-SUFFIX,oewabox.at
+[包含去重] DOMAIN-SUFFIX,raven.adeptmind.ai                   # 溯源: DOMAIN-SUFFIX,adeptmind.ai
 [包含去重] DOMAIN-SUFFIX,risk.aonunited.com                   # 溯源: DOMAIN-SUFFIX,aonunited.com
 [包含去重] DOMAIN-SUFFIX,secure.1-cl0ud.com                   # 溯源: DOMAIN-SUFFIX,1-cl0ud.com
 [包含去重] DOMAIN-SUFFIX,secure.adpinfo.com                   # 溯源: DOMAIN-SUFFIX,adpinfo.com
@@ -2162,7 +2163,6 @@
 [包含去重] DOMAIN-SUFFIX,container.pepperjam.com              # 溯源: DOMAIN-SUFFIX,pepperjam.com
 [包含去重] DOMAIN-SUFFIX,scout.us2.salesloft.com              # 溯源: DOMAIN-SUFFIX,salesloft.com
 [包含去重] DOMAIN-SUFFIX,solar.sharpmarketing.eu              # 溯源: DOMAIN-SUFFIX,sharpmarketing.eu
-[包含去重] DOMAIN-SUFFIX,stats.traffective.cloud              # 溯源: DOMAIN-SUFFIX,traffective.cloud
 [包含去重] DOMAIN-SUFFIX,fastimage.uve.weibo.com              # 溯源: DOMAIN-SUFFIX,uve.weibo.com
 [包含去重] DOMAIN-SUFFIX,smetrics.williamhill.es              # 溯源: DOMAIN-SUFFIX,williamhill.es
 [包含去重] DOMAIN-SUFFIX,adpia130611.adpinfo.com              # 溯源: DOMAIN-SUFFIX,adpinfo.com
