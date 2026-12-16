@@ -1,7 +1,7 @@
-# 规则合并审计日志 - 2026-12-15 07:31:39
+# 规则合并审计日志 - 2026-12-16 09:36:04
 # ----------------------------------------------------------
-# 最终规则总数: 238951
-# 逻辑精简总数: 3066
+# 最终规则总数: 239741
+# 逻辑精简总数: 3070
 # ----------------------------------------------------------
 
 [包含去重] DOMAIN-SUFFIX,s.axon.ai                            # 溯源: DOMAIN-SUFFIX,axon.ai
@@ -358,6 +358,7 @@
 [包含去重] DOMAIN-SUFFIX,bd-js.duote.com                      # 溯源: DOMAIN-SUFFIX,duote.com
 [包含去重] DOMAIN-SUFFIX,bd-js1.2345.com                      # 溯源: DOMAIN-SUFFIX,2345.com
 [包含去重] DOMAIN-SUFFIX,bdcode.2345.com                      # 溯源: DOMAIN-SUFFIX,2345.com
+[包含去重] DOMAIN-SUFFIX,bgtfr6.mno.link                      # 溯源: DOMAIN-SUFFIX,mno.link
 [包含去重] DOMAIN-SUFFIX,c-gtc.getui.net                      # 溯源: DOMAIN-SUFFIX,getui.net
 [包含去重] DOMAIN-SUFFIX,cdn.smlog.co.kr                      # 溯源: DOMAIN-SUFFIX,smlog.co.kr
 [包含去重] DOMAIN-SUFFIX,cdn.xianliao.me                      # 溯源: DOMAIN-SUFFIX,xianliao.me
@@ -1255,6 +1256,7 @@
 [包含去重] DOMAIN-SUFFIX,tag.rmp.rakuten.com                  # 溯源: DOMAIN-SUFFIX,rmp.rakuten.com
 [包含去重] DOMAIN-SUFFIX,analytics.shorte.st                  # 溯源: DOMAIN-SUFFIX,shorte.st
 [包含去重] DOMAIN-SUFFIX,stats.smartclip.net                  # 溯源: DOMAIN-SUFFIX,smartclip.net
+[包含去重] DOMAIN-SUFFIX,a.smartfloralab.com                  # 溯源: DOMAIN-SUFFIX,smartfloralab.com
 [包含去重] DOMAIN-SUFFIX,win.staticstuff.net                  # 溯源: DOMAIN-SUFFIX,staticstuff.net
 [包含去重] DOMAIN-SUFFIX,capture.trackjs.com                  # 溯源: DOMAIN-SUFFIX,trackjs.com
 [包含去重] DOMAIN-SUFFIX,in.treasuredata.com                  # 溯源: DOMAIN-SUFFIX,treasuredata.com
@@ -2154,6 +2156,7 @@
 [包含去重] DOMAIN-SUFFIX,marketing.net.home24.at              # 溯源: DOMAIN-SUFFIX,net.home24.at
 [包含去重] DOMAIN-SUFFIX,marketing.net.home24.be              # 溯源: DOMAIN-SUFFIX,net.home24.be
 [包含去重] DOMAIN-SUFFIX,marketing.net.home24.de              # 溯源: DOMAIN-SUFFIX,net.home24.de
+[包含去重] DOMAIN-SUFFIX,marketing.net.home24.nl              # 溯源: DOMAIN-SUFFIX,net.home24.nl
 [包含去重] DOMAIN-SUFFIX,contadores.miarroba.com              # 溯源: DOMAIN-SUFFIX,miarroba.com
 [包含去重] DOMAIN-SUFFIX,zxid-m.mobileservice.cn              # 溯源: DOMAIN-SUFFIX,mobileservice.cn
 [包含去重] DOMAIN-SUFFIX,nsm.tr.netsalesmedia.pl              # 溯源: DOMAIN-SUFFIX,tr.netsalesmedia.pl
@@ -2672,6 +2675,7 @@
 [包含去重] DOMAIN-SUFFIX,bdtestsendpulse.branch.rocks         # 溯源: DOMAIN-SUFFIX,branch.rocks
 [包含去重] DOMAIN-SUFFIX,carrick-ui.advoncommerce.com         # 溯源: DOMAIN-SUFFIX,advoncommerce.com
 [包含去重] DOMAIN-SUFFIX,click-dsp-east.nativeads.com         # 溯源: DOMAIN-SUFFIX,nativeads.com
+[包含去重] DOMAIN-SUFFIX,click-dsp-west.nativeads.com         # 溯源: DOMAIN-SUFFIX,nativeads.com
 [包含去重] DOMAIN-SUFFIX,customers-lidl.kameleoon.com         # 溯源: DOMAIN-SUFFIX,kameleoon.com
 [包含去重] DOMAIN-SUFFIX,d-collector.jennifersoft.com         # 溯源: DOMAIN-SUFFIX,jennifersoft.com
 [包含去重] DOMAIN-SUFFIX,email-icubespro.branch.rocks         # 溯源: DOMAIN-SUFFIX,branch.rocks
