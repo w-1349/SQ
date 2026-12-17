@@ -1,7 +1,7 @@
-# 规则合并审计日志 - 2026-12-17 00:20:05
+# 规则合并审计日志 - 2026-12-17 19:57:02
 # ----------------------------------------------------------
-# 最终规则总数: 240050
-# 逻辑精简总数: 3070
+# 最终规则总数: 240410
+# 逻辑精简总数: 3074
 # ----------------------------------------------------------
 
 [包含去重] DOMAIN-SUFFIX,s.axon.ai                            # 溯源: DOMAIN-SUFFIX,axon.ai
@@ -17,6 +17,7 @@
 [包含去重] DOMAIN-SUFFIX,w.l.qq.com                           # 溯源: DOMAIN-SUFFIX,l.qq.com
 [包含去重] DOMAIN-SUFFIX,c.l.qq.com                           # 溯源: DOMAIN-SUFFIX,l.qq.com
 [包含去重] DOMAIN-SUFFIX,u.l.qq.com                           # 溯源: DOMAIN-SUFFIX,l.qq.com
+[包含去重] DOMAIN-SUFFIX,px.tds.bid                           # 溯源: DOMAIN-SUFFIX,tds.bid
 [包含去重] DOMAIN-SUFFIX,aim.loc.kr                           # 溯源: DOMAIN-SUFFIX,loc.kr
 [包含去重] DOMAIN-SUFFIX,b.grabo.bg                           # 溯源: DOMAIN-SUFFIX,grabo.bg
 [包含去重] DOMAIN-SUFFIX,js.smi2.ru                           # 溯源: DOMAIN-SUFFIX,smi2.ru
@@ -46,6 +47,7 @@
 [包含去重] DOMAIN-SUFFIX,p3.l.qq.com                          # 溯源: DOMAIN-SUFFIX,l.qq.com
 [包含去重] DOMAIN-SUFFIX,vd.l.qq.com                          # 溯源: DOMAIN-SUFFIX,l.qq.com
 [包含去重] DOMAIN-SUFFIX,cnt.rate.ru                          # 溯源: DOMAIN-SUFFIX,rate.ru
+[包含去重] DOMAIN-SUFFIX,cdn.tds.bid                          # 溯源: DOMAIN-SUFFIX,tds.bid
 [包含去重] DOMAIN-SUFFIX,et.twyn.com                          # 溯源: DOMAIN-SUFFIX,twyn.com
 [包含去重] DOMAIN-SUFFIX,ad.wsod.com                          # 溯源: DOMAIN-SUFFIX,wsod.com
 [包含去重] DOMAIN-SUFFIX,a.dynad.net                          # 溯源: DOMAIN-SUFFIX,dynad.net
@@ -338,6 +340,7 @@
 [包含去重] DOMAIN-SUFFIX,ads.mobgold.com                      # 溯源: DOMAIN-SUFFIX,mobgold.com
 [包含去重] DOMAIN-SUFFIX,zen.nuvorel.xyz                      # 溯源: DOMAIN-SUFFIX,nuvorel.xyz
 [包含去重] DOMAIN-SUFFIX,track.tappx.com                      # 溯源: DOMAIN-SUFFIX,tappx.com
+[包含去重] DOMAIN-SUFFIX,openrtb.tds.bid                      # 溯源: DOMAIN-SUFFIX,tds.bid
 [包含去重] DOMAIN-SUFFIX,mc.webvisor.org                      # 溯源: DOMAIN-SUFFIX,webvisor.org
 [包含去重] DOMAIN-SUFFIX,m.atm.youku.com                      # 溯源: DOMAIN-SUFFIX,atm.youku.com
 [包含去重] DOMAIN-SUFFIX,1.allyes.com.cn                      # 溯源: DOMAIN-SUFFIX,allyes.com.cn
@@ -1258,6 +1261,7 @@
 [包含去重] DOMAIN-SUFFIX,stats.smartclip.net                  # 溯源: DOMAIN-SUFFIX,smartclip.net
 [包含去重] DOMAIN-SUFFIX,a.smartfloralab.com                  # 溯源: DOMAIN-SUFFIX,smartfloralab.com
 [包含去重] DOMAIN-SUFFIX,win.staticstuff.net                  # 溯源: DOMAIN-SUFFIX,staticstuff.net
+[包含去重] DOMAIN-SUFFIX,instruments.tds.bid                  # 溯源: DOMAIN-SUFFIX,tds.bid
 [包含去重] DOMAIN-SUFFIX,capture.trackjs.com                  # 溯源: DOMAIN-SUFFIX,trackjs.com
 [包含去重] DOMAIN-SUFFIX,in.treasuredata.com                  # 溯源: DOMAIN-SUFFIX,treasuredata.com
 [包含去重] DOMAIN-SUFFIX,px.srvcs.tumblr.com                  # 溯源: DOMAIN-SUFFIX,srvcs.tumblr.com
